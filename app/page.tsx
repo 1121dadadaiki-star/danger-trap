@@ -23,7 +23,7 @@ export default function Home() {
 
     fuseAudio.current.play();
 
-    const isBoom = Math.random() < 0.1;
+    const isBoom = Math.random() < 0.3;
 
     setTimeout(() => {
       if (isBoom) {
